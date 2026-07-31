@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A searchable, computerized collection of recipes gathered through graduate school.">
+  <meta name="theme-color" content="#f3ecdc">
+  <title>Grad School Recipes</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#recipes">Skip to recipes</a>
+
+  <header class="hero">
+    <nav class="nav shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Grad School Recipes home">
+        <span class="brand-mark" aria-hidden="true">G</span>
+        <span>Grad School Recipes</span>
+      </a>
+      <a class="nav-link" href="#about">The story</a>
+    </nav>
+
+    <div class="hero-grid shell" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">A well-fed thesis is a finished thesis</p>
+        <h1>Recipes from<br><em>grad school.</em></h1>
+        <p class="hero-intro">Handwritten recipes, now gathered into one searchable kitchen notebook.</p>
+        <a class="hero-cta" href="#recipes">Find a recipe <span aria-hidden="true">↓</span></a>
+      </div>
+
+      <div class="hero-art" aria-label="Original handwritten Kadhai Paneer recipe note">
+        <figure class="paper paper-one">
+          <img src="assets/scans/page-31.jpg" alt="Original handwritten Kadhai Paneer recipe">
+        </figure>
+        <span class="tape tape-one" aria-hidden="true"></span>
+        <span class="scribble" aria-hidden="true">made with<br>what was<br>in the pantry</span>
+      </div>
+    </div>
+    <div class="hero-rule" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section class="catalog shell" id="recipes" aria-labelledby="recipe-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The computerized notebook</p>
+          <h2 id="recipe-heading">Peek into the kitchen,<br>ready to cook</h2>
+        </div>
+        <p class="catalog-note">Quantities are shown when the original notes recorded them. Otherwise, season to taste - just as these recipes were cooked.</p>
+      </div>
+
+      <div class="toolbar" aria-label="Recipe search and filters">
+        <label class="search-box">
+          <span class="sr-only">Search recipes or ingredients</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.4A7.75 7.75 0 1 1 3.5 11.25a7.75 7.75 0 0 1 15.5 0Z"/></svg>
+          <input id="search" type="search" placeholder="Search by dish or ingredient..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+      </div>
+
+      <div class="recipe-grid" id="recipe-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span aria-hidden="true">✺</span>
+        <h3>No recipe found</h3>
+        <p>Try another dish, ingredient, or category.</p>
+        <button type="button" id="clear-search">Clear search</button>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about-inner shell">
+        <div class="about-copy">
+          <p class="eyebrow">The story</p>
+          <h2 id="about-heading">Finding solace<br>in the kitchen.</h2>
+        </div>
+        <div class="about-text">
+          <p>Meenal was a PhD student at the University of Maryland, College Park, learning that research often brings many failures before any real success. After an entire day of work, she would come home frustrated and unsure whether she had achieved anything at all.</p>
+          <p>During the solitude of the COVID era, she found solace in the kitchen. She used her creativity to make the best-tasting food she could from the simplest, most readily available ingredients. This collection is a memoir of those days - a record of comfort, resilience, and the joy she found in cooking when she was often alone.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <p>Grad School Recipes <span aria-hidden="true">·</span> From the notebook to the browser</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="recipe-dialog" id="recipe-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell">
+      <button class="dialog-close" type="button" aria-label="Close recipe">×</button>
+      <div id="dialog-content"></div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">Please enable JavaScript to browse the computerized recipes.</p>
+  </noscript>
+  <script src="recipes.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
